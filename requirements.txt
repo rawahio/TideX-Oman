@@ -1,0 +1,10 @@
+streamlit>=1.50
+pandas
+numpy
+plotly>=6.0
+fpdf2>=2.8
+uharfbuzz
+xarray
+netcdf4
+global-land-mask
+scipy
